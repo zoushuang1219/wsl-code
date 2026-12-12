@@ -1,3 +1,4 @@
 *.o
 hello
 swap-pointer
+my-string
